@@ -1,0 +1,16 @@
+<script th:inline="javascript">
+    const labels = [[${dates}]];
+    const values = [[${values}]];
+
+    new Chart(document.getElementById('chart'), {
+        type: 'line',
+        data: {
+            labels: labels,
+            datasets: [{
+                label: [[${type.name}]],
+                data: values,
+                borderWidth: 2
+            }]
+        }
+    });
+</script>

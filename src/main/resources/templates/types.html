@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Типы анализов</title>
+</head>
+<body>
+<div class="container">
+    <h1>Добавление типов анализов</h1>
+    <form th:action="@{/types/add}" method="post">
+        <select name="categoryId" class="form-select">
+            <option th:each="cat : ${categories}" th:value="${cat.id}" th:text="${cat.name}"></option>
+        </select>
+        <input type="text" name="name" placeholder="Название типа" class="form-control">
+        <input type="text" name="units" placeholder="Единицы измерения" class="form-control">
+        <button type="submit" class="btn btn-primary">Добавить</button>
+    </form>
+    <ul>
+        <li th:each="type : ${types}" th:text="${type.name} + ' (' + ${type.units} + ') - ' + ${type.category.name}"></li>
+    </ul>
+</div>
+</body>
+</html>
