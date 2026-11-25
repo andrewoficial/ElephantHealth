@@ -36,3 +36,28 @@ build/
 
 ### Mac OS ###
 .DS_Store
+# generated files (Migrate-Pass1)
+.gradle/
+.kotlin/
+out/
+logs/
+fyne-cross/
+data/
+lus-data/
+releases/
+__pycache__/
+.pio/
+.pioenvs/
+_local/
+*.dex
+*.elf
+*.hex
+*.bin
+*.pyc
+*.log
+dependency-reduced-pom.xml
+local.properties
+*~
+*.lock
+*.exe
+
